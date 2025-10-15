@@ -1,0 +1,14 @@
+Papers/Studies
+Procedural Generation of Game-Worlds - https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=3006&context=theses
+The Cellular Automaton Method for Generating Random Cave-Like Levels - https://www.roguebasin.com/index.php/Cellular_Automata_Method_for_Generating_Random_Cave-Like_Levels
+Procedural Generation of Infinite Terrain from Real-World Elevation - https://www.jcgt.org/published/0003/01/04/paper.pdf
+Visually Improved Erosion Algorithm for the Procedural Generation of Tile-based Terrain - https://arxiv.org/abs/2210.14496
+A Survey of Procedural Content Generation Techniques Suitable to Game Development - https://www.researchgate.net/publication/261483105_A_Survey_of_Procedural_Content_Generation_Techniques_Suitable_to_Game_Development
+Algorithms and Approaches for Procedural Terrain Generation - https://www.researchgate.net/publication/309222205_Algorithms_and_Approaches_for_Procedural_Terrain_Generation_-_A_Brief_Review_of_Current_Techniques
+Procedural Content Generation in Games: A Survey with Insights on Emerging LLM Integration - https://arxiv.org/html/2410.15644v1
+
+Videos
+ExileCon Dev Talk - Procedural World Generation in Path of Exile  - https://www.youtube.com/watch?v=EXnoHTqO7TE
+
+Extra Resources
+Procedurl content generation wiki - http://pcg.wikidot.com/
